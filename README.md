@@ -1,2 +1,2 @@
-# cb-hub
+# CB-hub
 Chonburi Commercial Intelligence Hub
