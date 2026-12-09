@@ -1,5 +1,5 @@
 // Chonburi Commercial Intelligence Hub — Offline-Ready Service Worker (U-10 + M-03)
-const CACHE_NAME = 'cb-hub-shell-v1';
+const CACHE_NAME = 'cb-hub-shell-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
