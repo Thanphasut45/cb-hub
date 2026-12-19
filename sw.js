@@ -1,6 +1,6 @@
 // Chonburi Commercial Intelligence Hub — Offline PWA Service Worker
 // CACHE_VERSION is automatically stamped by update_dashboard.py on every build.
-const CACHE_VERSION = 'cb-hub-v180-20261219141523-7a4c35';
+const CACHE_VERSION = 'cb-hub-v181-20261219142518-97f37b';
 const CACHE_NAME = CACHE_VERSION;
 const CORE_ASSETS = [
   './index.html',
